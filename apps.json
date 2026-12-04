@@ -1,32 +1,10 @@
 {
-    },
-    {
-      "title": "فيديوهات وموسيقى وبث مباشر",
-      "subtitle": "مميزات اليوتيوب\n1- تحميل ( فيديو - شورتس - صوت )",
-      "badge": "متوفر الآن",
-      "bannerURL": "https://example.com/banners/iqtube.jpg",
-      "gradient": [
-        "C62E36",
-        "4A0F14"
-      ],
-      "height": 560,
-      "app": {
-        "name": "iQTube",
-        "bundleIdentifier": "com.example.iqtube",
-        "developerName": "iQ",
-        "category": "أدوات",
-        "iconURL": "https://example.com/icons/iqtube.png",
-        "version": "21.44.4",
-        "downloadURL": "https://example.com/ipa/iqtube.ipa",
-        "size": 98000000,
-        "localizedDescription": "فيديوهات وموسيقى وبث مباشر."
-      }
-    },
+  "cards": [
     {
       "title": "iStore",
       "subtitle": "متجر تطبيقات",
       "badge": "جديد",
-      "bannerURL": "https://example.com/banners/istore.jpg",
+      "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/008f431159c2f7d7b82bd558725ac90237917dc4/Banner/IMG_3320.png",
       "gradient": [
         "2E5CC6",
         "0F1A4A"
