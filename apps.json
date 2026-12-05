@@ -37,6 +37,25 @@
         "size": 0,
         "localizedDescription": "تأتي بميزات عديدة - وضع الشبح (الرسائل والقصص)"
       }
+    },
+    {
+      "title": "GTA V",
+      "subtitle": "عالم إلكتروني حيوي دائم التطور متعدد اللاعبين",
+      "badge": "متوفر الآن",
+      "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/d5cee4500749a297285d2fa726e267f1e7c65152/Banner/IMG_3645.jpeg",
+      "gradient": ["C9A227", "3B2F0B"],
+      "height": 350,
+      "app": {
+        "name": "GTA V",
+        "bundleIdentifier": "com.rockstar.gtav",
+        "developerName": "Rockstar Games",
+        "category": "ألعاب أكشن",
+        "iconURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/d5cee4500749a297285d2fa726e267f1e7c65152/icons/IMG_3646.jpeg",
+        "version": "2.0",
+        "downloadURL": "https://github.com/khattab0x/TodayStore/releases/download/V1/GTA.ipa",
+        "size": 0,
+        "localizedDescription": "يمكنك لعب مع أصدقائك الآن في GTA VIP"
+      }
     }
   ]
 }
