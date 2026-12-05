@@ -1,26 +1,19 @@
 {
-  "cards": [
-    {
-      "title": "iStore",
-      "subtitle": "متجر تطبيقات",
-      "badge": "حصري على Ksign",
-      "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/008f431159c2f7d7b82bd558725ac90237917dc4/Banner/IMG_3320.png",
-      "gradient": [
-        "2E5CC6",
-        "0F1A4A"
-      ],
-      "height": 350,
-      "app": {
-        "name": "iStore",
-        "bundleIdentifier": "com.example.istore",
-        "developerName": "iStore",
-        "category": "تطبيقات معدلة",
-        "iconURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/2559e9de85eeb071b56093ccda7fb766a907a84a/icons/IMG_3320.png",
-        "version": "4.0",
-        "downloadURL": "https://github.com/khattab0x/TodayStore/releases/download/IPAtoday/iStore-unsigned.ipa",
-        "size": 4,
-        "localizedDescription": "الإصدار الجديد من KSign 4.0"
-      }
-    }
-  ]
+  "title": "iQTele",
+  "subtitle": "برنامج مراسلة فورية نقية بسيط سريع آمن",
+  "badge": "حصري على Ksign",
+  "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/70a25b9f159a5045db7e409047f317dd06491184/Banner/IMG_3642.jpeg",
+  "gradient": ["2AABEE", "0F3A5F"],
+  "height": 350,
+  "app": {
+    "name": "iQTele",
+    "bundleIdentifier": "<com.example.iqtele>",
+    "developerName": "iQ",
+    "category": "تطبيقات تواصل",
+    "iconURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/93b2c97bfcdf59043f586acbe2bf8c7842f8f7f8/icons/IMG_3643.jpeg",
+    "version": "13.3",
+    "downloadURL": "https://github.com/khattab0x/TodayStore/releases/download/IQ/iQTele_1.6.ipa",
+    "size": 0,
+    "localizedDescription": "تأتي بميزات عديدة - وضع الشبح (الرسائل والقصص)"
+  }
 }
