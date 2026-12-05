@@ -9,7 +9,7 @@
         "2E5CC6",
         "0F1A4A"
       ],
-      "height": 560,
+      "height": 450,
       "app": {
         "name": "iStore",
         "bundleIdentifier": "com.example.istore",
@@ -18,7 +18,7 @@
         "iconURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/2559e9de85eeb071b56093ccda7fb766a907a84a/icons/IMG_3320.png",
         "version": "4.0",
         "downloadURL": "https://github.com/khattab0x/TodayStore/releases/download/IPAtoday/iStore-unsigned.ipa",
-        "size": 0,
+        "size": 8,
         "localizedDescription": "الإصدار الجديد من KSign 4.0"
       }
     }
