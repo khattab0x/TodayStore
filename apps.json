@@ -18,44 +18,6 @@
         "size": 92274688,
         "localizedDescription": "تأتي بميزات عديدة - وضع الشبح (الرسائل والقصص)"
       }
-    },
-    {
-      "title": "عالم إلكتروني حيوي دائم التطور متعدد اللاعبين",
-      "subtitle": "العب مع أصدقائك الآن",
-      "badge": "متوفر الآن",
-      "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/d5cee4500749a297285d2fa726e267f1e7c65152/Banner/IMG_3645.jpeg",
-      "gradient": ["3E8E41", "0F2E12"],
-      "app": {
-        "name": "GTA V",
-        "bundleIdentifier": "com.rockstar.gtav",
-        "developerName": "Rockstar Games",
-        "category": "ألعاب أكشن",
-        "iconURL": "https://github.com/khattab0x/TodayStore/blob/80e9371721e56e80e80334c9fde0a3a2bb27e95c/icons/rockstar-games.jpeg",
-        "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/d5cee4500749a297285d2fa726e267f1e7c65152/Banner/IMG_3645.jpeg",
-        "version": "2.0",
-        "downloadURL": "https://github.com/khattab0x/TodayStore/releases/download/V1/GTA.ipa",
-        "size": 92274688,
-        "localizedDescription": "يمكنك لعب مع أصدقائك الآن في GTA VIP"
-      }
-    },
-    {
-      "title": "أفلام ومسلسلات ومباريات في تطبيق واحد",
-      "subtitle": "وثائقيات ودوريات أوروبا",
-      "badge": "متوفر الآن",
-      "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/98f0d5c57cd4ccae51bba7faab8c85c19c19c9e9/Banner/IMG_3659.jpeg",
-      "gradient": ["2ECC71", "0B3D1E"],
-      "app": {
-        "name": "iQTv",
-        "bundleIdentifier": "com.iq.iqtv",
-        "developerName": "iQ",
-        "category": "أدوات",
-        "iconURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/8ae966d95a5943b80df01b5f22bf3598e70f6452/icons/IMG_3660.jpeg",
-        "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/98f0d5c57cd4ccae51bba7faab8c85c19c19c9e9/Banner/IMG_3659.jpeg",
-        "version": "3",
-        "downloadURL": "https://github.com/khattab0x/TodayStore/releases/download/IQTv/iQTv.ipa",
-        "size": 92274688,
-        "localizedDescription": "مكتبة ضخمة من الأفلام الروائية والوثائقيات والمسلسلات، ومباريات كرة القدم ودوريات أوروبا"
-      }
     }
   ]
 }
