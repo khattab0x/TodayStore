@@ -1,8 +1,8 @@
 {
   "cards": [
     {
-      "title": "iQTele",
-      "subtitle": "برنامج مراسلة فورية نقية بسيط سريع آمن",
+      "title": "مراسلة فورية نقية وبسيطة، سريعة وآمنة",
+      "subtitle": "وضع الشبح للرسائل والقصص وميزات عديدة",
       "badge": "حصري على Ksign",
       "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/70a25b9f159a5045db7e409047f317dd06491184/Banner/IMG_3642.jpeg",
       "gradient": ["2AABEE", "0F3A5F"],
@@ -19,8 +19,8 @@
       }
     },
     {
-      "title": "GTA V",
-      "subtitle": "عالم إلكتروني حيوي دائم التطور متعدد اللاعبين",
+      "title": "عالم إلكتروني حيوي دائم التطور متعدد اللاعبين",
+      "subtitle": "العب مع أصدقائك الآن",
       "badge": "متوفر الآن",
       "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/d5cee4500749a297285d2fa726e267f1e7c65152/Banner/IMG_3645.jpeg",
       "gradient": ["3E8E41", "0F2E12"],
@@ -37,8 +37,8 @@
       }
     },
     {
-      "title": "iQTv",
-      "subtitle": "أفلام ومسلسلات ومباريات",
+      "title": "أفلام ومسلسلات ومباريات في تطبيق واحد",
+      "subtitle": "وثائقيات ودوريات أوروبا",
       "badge": "متوفر الآن",
       "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/98f0d5c57cd4ccae51bba7faab8c85c19c19c9e9/Banner/IMG_3659.jpeg",
       "gradient": ["2ECC71", "0B3D1E"],
