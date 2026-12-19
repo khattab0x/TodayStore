@@ -5,8 +5,12 @@
       "subtitle": "وضع الشبح للرسائل والقصص وميزات عديدة",
       "badge": " متوفر الان ",
       "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/70a25b9f159a5045db7e409047f317dd06491184/Banner/IMG_3642.jpeg",
-      "gradient": ["2AABEE", "0F3A5F"],
-      "height": 354,
+      "gradient": [
+        "2AABEE",
+        "0F3A5F"
+      ],
+      "height": 434,
+      "borderColor": "2AABEE",
       "app": {
         "name": "iQTele",
         "bundleIdentifier": "com.iq.iqtele",
@@ -37,8 +41,12 @@
       "subtitle": "لعبة الأكشن الأشهر",
       "badge": " متوفر الان ",
       "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/e81435ac2bf5fc0cb181f21bee3a0fe54556cebd/Banner/IMG_3645.jpeg",
-      "gradient": ["2E7D32", "0B2A0E"],
+      "gradient": [
+        "2E7D32",
+        "0B2A0E"
+      ],
       "height": 434,
+      "borderColor": "3E8E41",
       "app": {
         "name": "GTA V",
         "bundleIdentifier": "com.example.gtav",
