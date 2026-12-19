@@ -66,6 +66,36 @@
         "size": 119000000,
         "localizedDescription": "GTA V"
       }
+    },
+    {
+      "title": "فورزا هورايزن 2",
+      "subtitle": "اوفلاين فقط",
+      "badge": " متوفر الان ",
+      "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/bd5d35a8bc7e46e49822ca47a035349584f1af81/Banner/IMG_4110.jpeg",
+      "gradient": [
+        "E8590C",
+        "3A1604"
+      ],
+      "height": 434,
+      "app": {
+        "name": "Forza Horizon 2",
+        "bundleIdentifier": "com.example.forzahorizon2",
+        "developerName": "Playground Games",
+        "category": "العاب اكشن",
+        "iconURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/d529f6b5fada4a8393a4f48a64b170e06f2d2afe/icons/IMG_4106.png",
+        "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/bd5d35a8bc7e46e49822ca47a035349584f1af81/Banner/IMG_4110.jpeg",
+        "screenshots": {
+          "iphone": [
+            "https://raw.githubusercontent.com/khattab0x/TodayStore/d529f6b5fada4a8393a4f48a64b170e06f2d2afe/icons/IMG_4107.jpeg",
+            "https://raw.githubusercontent.com/khattab0x/TodayStore/d529f6b5fada4a8393a4f48a64b170e06f2d2afe/icons/IMG_4108.jpeg",
+            "https://raw.githubusercontent.com/khattab0x/TodayStore/d529f6b5fada4a8393a4f48a64b170e06f2d2afe/icons/IMG_4109.jpeg"
+          ]
+        },
+        "version": "1.0",
+        "downloadURL": "https://github.com/khattab0x/TodayStore/releases/download/IQTv/Forza.Horizon.ipa",
+        "size": 56000000,
+        "localizedDescription": "فورزا هورايزن 2 - اوفلاين فقط\n\nطريقة تحميل وتثبيت ملفات اللعبة\n\n1. حمّل ملف الداتا من الرابط:\nhttps://datanodes.to/o28p94rs1ry0/Forza_Horizon_2.zip\n2. افتح تطبيق الملفات وانتقل إلى التنزيلات.\n3. اضغط على ملف ZIP لفك الضغط واستخراج الملفات.\n4. انسخ محتويات مجلد اللعبة.\n5. انتقل إلى المسار التالي:\n\nOn My iPhone > FH2 > game_root\n\n6. الصق الملفات داخل مجلد game_root مباشرة.\n7. بعد اكتمال نقل الملفات افتح اللعبة مجددا واستمتع بالتجربة."
+      }
     }
   ]
 }
