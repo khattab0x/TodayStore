@@ -31,6 +31,33 @@
         "size": 55,
         "localizedDescription": "تأتي بميزات عديدة - وضع الشبح (الرسائل والقصص)"
       }
+    },
+    {
+      "title": "GTA V",
+      "subtitle": "لعبة الأكشن الأشهر",
+      "badge": " متوفر الان ",
+      "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/e81435ac2bf5fc0cb181f21bee3a0fe54556cebd/Banner/IMG_3645.jpeg",
+      "gradient": ["2E7D32", "0B2A0E"],
+      "height": 560,
+      "app": {
+        "name": "GTA V",
+        "bundleIdentifier": "com.example.gtav",
+        "developerName": "Rockstar Games",
+        "category": "أكشن",
+        "iconURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/e81435ac2bf5fc0cb181f21bee3a0fe54556cebd/icons/IMG_3793.png",
+        "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/e81435ac2bf5fc0cb181f21bee3a0fe54556cebd/Banner/IMG_3645.jpeg",
+        "screenshots": {
+          "iphone": [
+            "https://raw.githubusercontent.com/khattab0x/TodayStore/b76b854f0ceb1ce1444f3f7a4e8808fe60c4cb6e/icons/IMG_4094.jpeg",
+            "https://raw.githubusercontent.com/khattab0x/TodayStore/b76b854f0ceb1ce1444f3f7a4e8808fe60c4cb6e/icons/IMG_4095.jpeg",
+            "https://raw.githubusercontent.com/khattab0x/TodayStore/b76b854f0ceb1ce1444f3f7a4e8808fe60c4cb6e/icons/IMG_4096.jpeg"
+          ]
+        },
+        "version": "1.0",
+        "downloadURL": "https://github.com/khattab0x/TodayStore/releases/download/V1/GTA.ipa",
+        "size": 119000000,
+        "localizedDescription": "GTA V"
+      }
     }
   ]
 }
