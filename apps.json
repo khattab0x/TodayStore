@@ -6,7 +6,7 @@
       "badge": " متوفر الان ",
       "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/70a25b9f159a5045db7e409047f317dd06491184/Banner/IMG_3642.jpeg",
       "gradient": ["2AABEE", "0F3A5F"],
-      "height": 560,
+      "height": 354,
       "app": {
         "name": "iQTele",
         "bundleIdentifier": "com.iq.iqtele",
@@ -28,7 +28,7 @@
         },
         "version": "13.3",
         "downloadURL": "https://github.com/khattab0x/TodayStore/releases/download/IQ/iQTele_1.6.ipa",
-        "size": 55,
+        "size": 55000000,
         "localizedDescription": "تأتي بميزات عديدة - وضع الشبح (الرسائل والقصص)"
       }
     },
@@ -38,7 +38,7 @@
       "badge": " متوفر الان ",
       "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/e81435ac2bf5fc0cb181f21bee3a0fe54556cebd/Banner/IMG_3645.jpeg",
       "gradient": ["2E7D32", "0B2A0E"],
-      "height": 560,
+      "height": 434,
       "app": {
         "name": "GTA V",
         "bundleIdentifier": "com.example.gtav",
