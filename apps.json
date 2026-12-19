@@ -1,31 +1,36 @@
 {
-  "title": "مراسلة فورية نقية وبسيطة،  ",
-  "subtitle": "وضع الشبح للرسائل والقصص وميزات عديدة",
-  "badge": " متوفر الان ",
-  "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/70a25b9f159a5045db7e409047f317dd06491184/Banner/IMG_3642.jpeg",
-  "gradient": ["2AABEE", "0F3A5F"],
-  "app": {
-    "name": "iQTele",
-    "bundleIdentifier": "com.iq.iqtele",
-    "developerName": "iQ",
-    "category": "تطبيقات تواصل",
-    "iconURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/93b2c97bfcdf59043f586acbe2bf8c7842f8f7f8/icons/IMG_3643.jpeg",
-    "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/80ce23182f56caf683a6cbe81f3bb5e96974e93e/Bnr/IMG_3784.jpeg",
-    "screenshots": {
-      "iphone": [
-        "https://raw.githubusercontent.com/khattab0x/TodayStore/b740d69a3999b0cbd1b4b9f91fcbfffb5ad0f98b/ipad/IMG_4079.jpeg",
-        "https://raw.githubusercontent.com/khattab0x/TodayStore/b740d69a3999b0cbd1b4b9f91fcbfffb5ad0f98b/ipad/IMG_4080.jpeg",
-        "https://raw.githubusercontent.com/khattab0x/TodayStore/b740d69a3999b0cbd1b4b9f91fcbfffb5ad0f98b/ipad/IMG_4081.jpeg",
-        "https://raw.githubusercontent.com/khattab0x/TodayStore/b740d69a3999b0cbd1b4b9f91fcbfffb5ad0f98b/ipad/IMG_4082.jpeg"
-      ],
-      "ipad": [
-        "https://raw.githubusercontent.com/khattab0x/TodayStore/edef3669cc0561aaed736ad293434a50c02a0e42/ipad/IMG_4084.jpeg",
-        "https://raw.githubusercontent.com/khattab0x/TodayStore/edef3669cc0561aaed736ad293434a50c02a0e42/ipad/IMG_4085.jpeg"
-      ]
-    },
-    "version": "13.3",
-    "downloadURL": "https://github.com/khattab0x/TodayStore/releases/download/IQ/iQTele_1.6.ipa",
-    "size": 55,
-    "localizedDescription": "تأتي بميزات عديدة - وضع الشبح (الرسائل والقصص)"
-  }
+  "cards": [
+    {
+      "title": "مراسلة فورية نقية وبسيطة،  ",
+      "subtitle": "وضع الشبح للرسائل والقصص وميزات عديدة",
+      "badge": " متوفر الان ",
+      "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/70a25b9f159a5045db7e409047f317dd06491184/Banner/IMG_3642.jpeg",
+      "gradient": ["2AABEE", "0F3A5F"],
+      "height": 560,
+      "app": {
+        "name": "iQTele",
+        "bundleIdentifier": "com.iq.iqtele",
+        "developerName": "iQ",
+        "category": "تطبيقات تواصل",
+        "iconURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/93b2c97bfcdf59043f586acbe2bf8c7842f8f7f8/icons/IMG_3643.jpeg",
+        "bannerURL": "https://raw.githubusercontent.com/khattab0x/TodayStore/80ce23182f56caf683a6cbe81f3bb5e96974e93e/Bnr/IMG_3784.jpeg",
+        "screenshots": {
+          "iphone": [
+            "https://raw.githubusercontent.com/khattab0x/TodayStore/b740d69a3999b0cbd1b4b9f91fcbfffb5ad0f98b/ipad/IMG_4079.jpeg",
+            "https://raw.githubusercontent.com/khattab0x/TodayStore/b740d69a3999b0cbd1b4b9f91fcbfffb5ad0f98b/ipad/IMG_4080.jpeg",
+            "https://raw.githubusercontent.com/khattab0x/TodayStore/b740d69a3999b0cbd1b4b9f91fcbfffb5ad0f98b/ipad/IMG_4081.jpeg",
+            "https://raw.githubusercontent.com/khattab0x/TodayStore/b740d69a3999b0cbd1b4b9f91fcbfffb5ad0f98b/ipad/IMG_4082.jpeg"
+          ],
+          "ipad": [
+            "https://raw.githubusercontent.com/khattab0x/TodayStore/edef3669cc0561aaed736ad293434a50c02a0e42/ipad/IMG_4084.jpeg",
+            "https://raw.githubusercontent.com/khattab0x/TodayStore/edef3669cc0561aaed736ad293434a50c02a0e42/ipad/IMG_4085.jpeg"
+          ]
+        },
+        "version": "13.3",
+        "downloadURL": "https://github.com/khattab0x/TodayStore/releases/download/IQ/iQTele_1.6.ipa",
+        "size": 55,
+        "localizedDescription": "تأتي بميزات عديدة - وضع الشبح (الرسائل والقصص)"
+      }
+    }
+  ]
 }
